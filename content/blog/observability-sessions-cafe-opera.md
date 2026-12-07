@@ -1,11 +1,11 @@
 ---
-title: "Team Observe at Observability Sessions"
+title: "Our team at Observability Sessions"
 publishedAt: "2026-11-05"
-summary: "All three of us in Team Observe went to Observability Sessions at Café Opera in Stockholm. Here's what we took away about observing AI agents, how far people trust AI to act, and telemetry cost, and why small outings like this are worth doing as a team."
+summary: "All three of us on my team went to Observability Sessions at Café Opera in Stockholm. Here's what we took away about observing AI agents, how far people trust AI to act, and telemetry cost, and why small outings like this are worth doing as a team."
 slug: "observability-sessions-cafe-opera"
 ---
 
-All three of us in Team Observe went to Observability Sessions at Café Opera in Stockholm. It was a set of talks from Grafana Labs about where observability is heading now that AI agents both write a lot of the code and run in production. We took quite a lot of photos of slides, and since then I've gone through them and pulled out the parts that stuck.
+All three of us on my team went to Observability Sessions at Café Opera in Stockholm. It was a set of talks from Grafana Labs about where observability is heading now that AI agents both write a lot of the code and run in production. We took quite a lot of photos of slides, and since then I've gone through them and pulled out the parts that stuck.
 
 ## Watching agents
 

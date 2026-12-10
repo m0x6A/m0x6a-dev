@@ -7,7 +7,7 @@ slug: "i-pitched-waterfall-again"
 
 There's been a lot of talk lately about software factories, the idea that you put a set of specialised agents in a pipeline, feed a spec in at one end and get working software out at the other. I think it's a pretty bad idea, and the more I looked at the arguments for it, the more familiar they sounded, because they're basically the same arguments people used for the waterfall model.
 
-So I made a mock presentation to show that. It argues for an agentic software factory as convincingly as I could make it, using the classic waterfall arguments, and ends with "therefore, we are going with an agentic software factory". Then it turns around and goes through where each of those arguments broke the first time.
+Creating presentations has become my therapy for handling stupid ideas in software development, so I made a mock presentation to show that. It argues for an agentic software factory as convincingly as I could make it, using the classic waterfall arguments, and ends with "therefore, we are going with an agentic software factory". Then it turns around and goes through where each of those arguments broke the first time.
 
 ## How the deck works
 
